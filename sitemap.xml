@@ -2277,7 +2277,15 @@
   </url>
   <url>
     <loc>https://tkvk.in/emigrate-foreign-employer-registration</loc>
-    <lastmod>2026-11-12</lastmod><priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tkvk.in/emigrate-foreign-employer-registration"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://tkvk.in/ar/emigrate-foreign-employer-registration"/>
+    <lastmod>2026-12-23</lastmod><priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://tkvk.in/ar/emigrate-foreign-employer-registration</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tkvk.in/emigrate-foreign-employer-registration"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://tkvk.in/ar/emigrate-foreign-employer-registration"/>
+    <lastmod>2026-12-23</lastmod><priority>0.7</priority>
   </url>
   <url>
     <loc>https://tkvk.in/ecr-ecnr-emigration-clearance</loc>
